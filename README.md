@@ -4,20 +4,6 @@ Sou estudante de Redes de Computadores e estou iniciando minha trajetória na á
 
 Atualmente, busco desenvolver meus conhecimentos por meio da faculdade, estudos e projetos práticos, com o objetivo de ganhar experiência e me preparar para minha primeira oportunidade na área.
 
-## 💻 O que estou estudando
-
-- Redes de Computadores
-- TCP/IP e Endereçamento IP
-- Sistemas Operacionais
-- Diagnóstico de Redes
-- Fundamentos de Segurança da Informação
-
-## 🛠️ Projetos
-
-### Diagnóstico Básico de Rede e Segurança
-
-Meu primeiro projeto prático voltado para a área de redes. Nele, utilizei ferramentas do Windows para conhecer melhor o funcionamento da minha rede, testar a conectividade e entender conceitos como endereço IP, gateway, DNS e rotas de comunicação.
-
 ## 🎯 Meus objetivos
 
 Quero continuar desenvolvendo meus conhecimentos em Redes e Infraestrutura e, ao longo da minha formação, me aprofundar em Segurança da Informação e Cibersegurança.
